@@ -102,7 +102,7 @@
             },
             {
               "code": "S",
-              "main": "Steventage",
+              "main": "Stevenage",
               "additional": null
             },
             {
@@ -206,7 +206,7 @@
             },
             {
               "code": "k",
-              "main": "Folkstone Central",
+              "main": "Folkestone Central",
               "additional": null
             },
             {
@@ -1747,27 +1747,27 @@
             {
               "code": "k",
               "main": "Epsom",
-              "additional": "Via Brenford 13"
+              "additional": "Via Brentford 13"
             },
             {
               "code": "l",
               "main": "Guildford",
-              "additional": "Via Brenford 57"
+              "additional": "Via Brentford 57"
             },
             {
               "code": "m",
               "main": "Hampton Court",
-              "additional": "Via Brenford 87"
+              "additional": "Via Brentford 87"
             },
             {
               "code": "n",
               "main": "Haslemere",
-              "additional": "Via Brenford 89"
+              "additional": "Via Brentford 89"
             },
             {
               "code": "o",
               "main": "Horsham",
-              "additional": "Via Brenford 99"
+              "additional": "Via Brentford 99"
             },
             {
               "code": "p",
@@ -1831,12 +1831,12 @@
             },
             {
               "code": "B",
-              "main": "Windsow & Eton",
+              "main": "Windsor & Eton",
               "additional": "Via Richmond 21"
             },
             {
               "code": "C",
-              "main": "Windsow & Eton Riverside",
+              "main": "Windsor & Eton Riverside",
               "additional": "Via Richmond 32"
             },
             {
@@ -1877,22 +1877,22 @@
             {
               "code": "K",
               "main": "Fratton",
-              "additional": "Via Wimbeldon 17"
+              "additional": "Via Wimbledon 17"
             },
             {
               "code": "L",
               "main": "Portsmouth & Southsea",
-              "additional": "Via Wimbeldon 18"
+              "additional": "Via Wimbledon 18"
             },
             {
               "code": "M",
               "main": "Portsmouth Harbour",
-              "additional": "Via Wimbeldon 32"
+              "additional": "Via Wimbledon 32"
             },
             {
               "code": "N",
               "main": "<Blank>",
-              "additional": "Via Wimbeldon 19"
+              "additional": "Via Wimbledon 19"
             },
             {
               "code": "O",
@@ -2236,7 +2236,7 @@
             },
             {
               "code": "Y",
-              "main": "LLandudno",
+              "main": "Llandudno",
               "additional": null
             },
             {
@@ -2451,7 +2451,7 @@
             },
             {
               "code": "w",
-              "main": "Sutotn via Wimbledon",
+              "main": "Sutton via Wimbledon",
               "additional": null
             },
             {
@@ -2491,7 +2491,7 @@
             },
             {
               "code": "b",
-              "main": "Potter Bar",
+              "main": "Potters Bar",
               "additional": null
             },
             {
@@ -2636,7 +2636,7 @@
             },
             {
               "code": "B",
-              "main": "Potter Bar",
+              "main": "Potters Bar",
               "additional": null
             },
             {
@@ -2806,7 +2806,7 @@
             },
             {
               "code": "g",
-              "main": "Glocester",
+              "main": "Gloucester",
               "additional": null
             },
             {
@@ -2816,7 +2816,7 @@
             },
             {
               "code": "i",
-              "main": "Cyffordd LLandudno",
+              "main": "Cyffordd Llandudno",
               "additional": null
             },
             {
@@ -2946,12 +2946,12 @@
             },
             {
               "code": "I",
-              "main": "LLandudno Junction",
+              "main": "Llandudno Junction",
               "additional": null
             },
             {
               "code": "J",
-              "main": "LLandudno",
+              "main": "Llandudno",
               "additional": null
             },
             {
@@ -3123,7 +3123,7 @@
             },
             {
               "code": "q",
-              "main": "Caerfyddin",
+              "main": "Caerfyrddin",
               "additional": null
             },
             {
@@ -3475,7 +3475,7 @@
             },
             {
               "code": "M",
-              "main": "Caerfyddin",
+              "main": "Caerfyrddin",
               "additional": null
             },
             {
@@ -3612,7 +3612,7 @@
             },
             {
               "code": "M",
-              "main": "Caerfyddin",
+              "main": "Caerfyrddin",
               "additional": null
             },
             {
@@ -4214,12 +4214,12 @@
             },
             {
               "code": "H",
-              "main": "Folkstone Ctl",
+              "main": "Folkestone Ctl",
               "additional": null
             },
             {
               "code": "I",
-              "main": "Folkstone West",
+              "main": "Folkestone West",
               "additional": null
             },
             {
@@ -4399,7 +4399,7 @@
             },
             {
               "code": "p",
-              "main": "Folkstone Central",
+              "main": "Folkestone Central",
               "additional": null
             },
             {
