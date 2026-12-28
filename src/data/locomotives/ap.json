@@ -5756,152 +5756,262 @@
           "operatorKey": "white",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "AFK",
               "main": "Ashford",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BKJ",
               "main": "Beckenham Junction",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "BFR",
               "main": "Blackfriars",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "BSR",
               "main": "Broadstairs",
               "additional": null
             },
             {
-              "code": "g",
+              "code": "BMS",
               "main": "Bromley South",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "CST",
               "main": "Cannon Street",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "CBE",
               "main": "Canterbury East",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "CBW",
               "main": "Canterbury West",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "CHX",
               "main": "Charing Cross",
               "additional": null
             },
             {
-              "code": "l",
+              "code": "DFD",
               "main": "Dartford",
               "additional": null
             },
             {
-              "code": "m",
+              "code": "DEA",
               "main": "Deal",
               "additional": null
             },
             {
-              "code": "n",
+              "code": "DVP",
               "main": "Dover Priory",
               "additional": null
             },
             {
-              "code": "o",
+              "code": "FAV",
               "main": "Faversham",
               "additional": null
             },
             {
-              "code": "p",
+              "code": "FKC",
               "main": "Folkestone Central",
               "additional": null
             },
             {
-              "code": "q",
+              "code": "FKE",
               "main": "Folkestone East",
               "additional": null
             },
             {
-              "code": "r",
+              "code": "GTW",
               "main": "Gatwick Airport",
               "additional": null
             },
             {
-              "code": "s",
+              "code": "GLM",
               "main": "Gillingham",
               "additional": null
             },
             {
-              "code": "t",
+              "code": "GRV",
               "main": "Gravesend",
               "additional": null
             },
             {
-              "code": "u",
+              "code": "HGS",
               "main": "Hastings",
               "additional": null
             },
             {
-              "code": "v",
+              "code": "HYS",
               "main": "Hayes",
               "additional": null
             },
             {
-              "code": "w",
+              "code": "HGM",
               "main": "Higham",
               "additional": null
             },
             {
-              "code": "x",
+              "code": "HGR",
               "main": "Hither Green",
               "additional": null
             },
             {
-              "code": "y",
+              "code": "HRH",
               "main": "Horsham",
               "additional": null
             },
             {
-              "code": "z",
+              "code": "KTH",
               "main": "Kent House",
               "additional": null
             },
             {
-              "code": "A",
+              "code": "LBG",
               "main": "London Bridge",
               "additional": null
             },
             {
-              "code": "W",
+              "code": "MDE",
+              "main": "Maidstone East",
+              "additional": null
+            },
+            {
+              "code": "MDW",
+              "main": "Maidstone West",
+              "additional": null
+            },
+            {
+              "code": "MAR",
+              "main": "Margate",
+              "additional": null
+            },
+            {
+              "code": "MSR",
+              "main": "Minster",
+              "additional": null
+            },
+            {
+              "code": "ORE",
+              "main": "Ore",
+              "additional": null
+            },
+            {
+              "code": "ORP",
+              "main": "Orpington",
+              "additional": null
+            },
+            {
+              "code": "PDW",
+              "main": "Paddock Wood",
+              "additional": null
+            },
+            {
+              "code": "PLU",
+              "main": "Plumstead",
+              "additional": null
+            },
+            {
+              "code": "RAM",
+              "main": "Ramsgate",
+              "additional": null
+            },
+            {
+              "code": "RDH",
+              "main": "Redhill",
+              "additional": null
+            },
+            {
+              "code": "RTR",
+              "main": "Rochester",
+              "additional": null
+            },
+            {
+              "code": "SDW",
+              "main": "Sandwich",
+              "additional": null
+            },
+            {
+              "code": "SEV",
+              "main": "Sevenoaks",
+              "additional": null
+            },
+            {
+              "code": "SSS",
+              "main": "Sheerness-on-Sea",
+              "additional": null
+            },
+            {
+              "code": "SIT",
+              "main": "Sittingbourne",
+              "additional": null
+            },
+            {
+              "code": "SGR",
+              "main": "Slade Green",
+              "additional": null
+            },
+            {
+              "code": "SOO",
+              "main": "Strood",
+              "additional": null
+            },
+            {
+              "code": "SAY",
+              "main": "Swanley",
+              "additional": null
+            },
+            {
+              "code": "TBD",
+              "main": "Three Bridges",
+              "additional": null
+            },
+            {
+              "code": "TON",
+              "main": "Tonbridge",
+              "additional": null
+            },
+            {
+              "code": "TBW",
+              "main": "Tunbridge Wells",
+              "additional": null
+            },
+            {
+              "code": "VIC",
               "main": "Victoria",
               "additional": null
             },
             {
-              "code": "Y",
+              "code": "WAT",
+              "main": "Waterloo",
+              "additional": null
+            },
+            {
+              "code": "OOS",
               "main": "Out of Service",
               "additional": null
             },
             {
-              "code": "Z",
+              "code": "SPE",
               "main": "Special",
               "additional": null
             }
@@ -5913,262 +6023,262 @@
           "operatorKey": "southern",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "BAA",
               "main": "Barnham",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BKJ",
               "main": "Beckenham Junction",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "BOG",
               "main": "Bognor Regis",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "BTN",
               "main": "Brighton",
               "additional": null
             },
             {
-              "code": "g",
+              "code": "CAT",
               "main": "Caterham",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "CCH",
               "main": "Chichester",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "CLJ",
               "main": "Clapham Junction",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "CDN",
               "main": "Coulsdon Town",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "CYP",
               "main": "Crystal Palace",
               "additional": null
             },
             {
-              "code": "l",
+              "code": "DKG",
               "main": "Dorking",
               "additional": null
             },
             {
-              "code": "m",
-              "main": "Eastbourne",
-              "additional": null
-            },
-            {
-              "code": "n",
+              "code": "ECR",
               "main": "East Croydon",
               "additional": null
             },
             {
-              "code": "o",
+              "code": "EGR",
               "main": "East Grinstead",
               "additional": null
             },
             {
-              "code": "p",
+              "code": "EBN",
+              "main": "Eastbourne",
+              "additional": null
+            },
+            {
+              "code": "EPS",
               "main": "Epsom",
               "additional": null
             },
             {
-              "code": "q",
+              "code": "EPD",
               "main": "Epsom Downs",
               "additional": null
             },
             {
-              "code": "r",
+              "code": "GTW",
               "main": "Gatwick Airport",
               "additional": null
             },
             {
-              "code": "s",
+              "code": "GLD",
               "main": "Guildford",
               "additional": null
             },
             {
-              "code": "t",
+              "code": "HGS",
               "main": "Hastings",
               "additional": null
             },
             {
-              "code": "u",
+              "code": "HHE",
               "main": "Haywards Heath",
               "additional": null
             },
             {
-              "code": "v",
+              "code": "HRH",
               "main": "Horsham",
               "additional": null
             },
             {
-              "code": "w",
+              "code": "HOV",
               "main": "Hove",
               "additional": null
             },
             {
-              "code": "x",
+              "code": "KPA",
               "main": "Kensington Olympia",
               "additional": null
             },
             {
-              "code": "y",
+              "code": "LIT",
               "main": "Littlehampton",
               "additional": null
             },
             {
-              "code": "z",
+              "code": "LBG",
               "main": "London Bridge",
               "additional": null
             },
             {
-              "code": "A",
+              "code": "VIC",
               "main": "London Victoria",
               "additional": null
             },
             {
-              "code": "B",
+              "code": "MKC",
               "main": "Milton Keynes Central",
               "additional": null
             },
             {
-              "code": "C",
+              "code": "NWD",
               "main": "Norwood Junction",
               "additional": null
             },
             {
-              "code": "D",
+              "code": "ORE",
               "main": "Ore",
               "additional": null
             },
             {
-              "code": "E",
-              "main": "Portsmouth Harbour",
-              "additional": null
-            },
-            {
-              "code": "F",
+              "code": "PMS",
               "main": "Portsmouth & Southsea",
               "additional": null
             },
             {
-              "code": "G",
+              "code": "PMH",
+              "main": "Portsmouth Harbour",
+              "additional": null
+            },
+            {
+              "code": "PUR",
               "main": "Purley",
               "additional": null
             },
             {
-              "code": "H",
+              "code": "RDH",
               "main": "Redhill",
               "additional": null
             },
             {
-              "code": "I",
+              "code": "REI",
               "main": "Reigate",
               "additional": null
             },
             {
-              "code": "J",
+              "code": "SEF",
               "main": "Seaford",
               "additional": null
             },
             {
-              "code": "K",
+              "code": "SRS",
               "main": "Selhurst",
               "additional": null
             },
             {
-              "code": "L",
+              "code": "SPB",
               "main": "Shepherds Bush",
               "additional": null
             },
             {
-              "code": "M",
+              "code": "SMI",
               "main": "Smitham",
               "additional": null
             },
             {
-              "code": "N",
-              "main": "Southampton Central",
-              "additional": null
-            },
-            {
-              "code": "O",
+              "code": "SCY",
               "main": "South Croydon",
               "additional": null
             },
             {
-              "code": "P",
+              "code": "SOU",
+              "main": "Southampton Central",
+              "additional": null
+            },
+            {
+              "code": "SRH",
               "main": "Streatham Hill",
               "additional": null
             },
             {
-              "code": "Q",
+              "code": "SUO",
               "main": "Sutton",
               "additional": null
             },
             {
-              "code": "R",
+              "code": "TAT",
               "main": "Tattenham Corner",
               "additional": null
             },
             {
-              "code": "S",
+              "code": "TBD",
               "main": "Three Bridges",
               "additional": null
             },
             {
-              "code": "T",
+              "code": "TON",
               "main": "Tonbridge",
               "additional": null
             },
             {
-              "code": "U",
+              "code": "WFJ",
               "main": "Watford Junction",
               "additional": null
             },
             {
-              "code": "V",
+              "code": "WCY",
               "main": "West Croydon",
               "additional": null
             },
             {
-              "code": "W",
+              "code": "WWO",
               "main": "West Worthing",
               "additional": null
             },
             {
-              "code": "X",
+              "code": "WRH",
               "main": "Worthing",
               "additional": null
             },
             {
-              "code": "Y",
+              "code": "WEB",
               "main": "www.southernrailway.com",
               "additional": null
             },
             {
-              "code": "Z",
+              "code": "SPE",
               "main": "Special",
               "additional": null
             }
@@ -6180,163 +6290,188 @@
           "operatorKey": "thameslink",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "AFK",
               "main": "Ashford International",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BKJ",
               "main": "Beckenham Junction",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "BDM",
               "main": "Bedford",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "BFR",
               "main": "Blackfriars",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "BTN",
+              "main": "Brighton",
+              "additional": null
+            },
+            {
+              "code": "BMS",
               "main": "Bromley South",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "CTK",
               "main": "City Thameslink",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "CRI",
               "main": "Cricklewood",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "ECR",
               "main": "East Croydon",
               "additional": null
             },
             {
-              "code": "l",
+              "code": "EPH",
               "main": "Elephant & Castle",
               "additional": null
             },
             {
-              "code": "m",
+              "code": "ZFD",
               "main": "Farringdon",
               "additional": null
             },
             {
-              "code": "n",
+              "code": "FLT",
               "main": "Flitwick",
               "additional": null
             },
             {
-              "code": "o",
+              "code": "GTW",
               "main": "Gatwick Airport",
               "additional": null
             },
             {
-              "code": "p",
+              "code": "HPD",
               "main": "Harpenden",
               "additional": null
             },
             {
-              "code": "q",
+              "code": "HHE",
               "main": "Haywards Heath",
               "additional": null
             },
             {
-              "code": "r",
+              "code": "KTH",
               "main": "Kent House",
               "additional": null
             },
             {
-              "code": "s",
+              "code": "KTN",
               "main": "Kentish Town",
               "additional": null
             },
             {
-              "code": "t",
+              "code": "LEA",
               "main": "Leagrave",
               "additional": null
             },
             {
-              "code": "u",
+              "code": "LBG",
               "main": "London Bridge",
               "additional": null
             },
             {
-              "code": "v",
+              "code": "VIC",
               "main": "London Victoria",
               "additional": null
             },
             {
-              "code": "w",
+              "code": "LUT",
               "main": "Luton",
               "additional": null
             },
             {
-              "code": "x",
+              "code": "ORP",
               "main": "Orpington",
               "additional": null
             },
             {
-              "code": "y",
-              "main": "Peckham Rye",
+              "code": "PRP",
+              "main": "Preston Park",
               "additional": null
             },
             {
-              "code": "z",
-              "main": "Peterborough",
+              "code": "RDT",
+              "main": "Radlett",
               "additional": null
             },
             {
-              "code": "A",
+              "code": "RDH",
+              "main": "Redhill",
+              "additional": null
+            },
+            {
+              "code": "RTR",
+              "main": "Rochester",
+              "additional": null
+            },
+            {
+              "code": "SEV",
+              "main": "Sevenoaks",
+              "additional": null
+            },
+            {
+              "code": "SAC",
+              "main": "St Albans City",
+              "additional": null
+            },
+            {
+              "code": "STP",
+              "main": "St Pancras",
+              "additional": null
+            },
+            {
+              "code": "SUO",
               "main": "Sutton",
               "additional": null
             },
             {
-              "code": "B",
-              "main": "Thameslink",
+              "code": "TBD",
+              "main": "Three Bridges",
               "additional": null
             },
             {
-              "code": "C",
-              "main": "Tonbridge",
-              "additional": null
-            },
-            {
-              "code": "D",
+              "code": "WHP",
               "main": "West Hampstead",
               "additional": null
             },
             {
-              "code": "E",
+              "code": "WIM",
               "main": "Wimbledon",
               "additional": null
             },
             {
-              "code": "F",
-              "main": "Woking",
+              "code": "OOS",
+              "main": "Out of Service",
               "additional": null
             },
             {
-              "code": "G",
-              "main": "Woolwich Arsenal",
+              "code": "SPE",
+              "main": "Special",
               "additional": null
             }
           ],
@@ -8695,262 +8830,262 @@
           "operatorKey": "southern",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "BAA",
               "main": "Barnham",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BKJ",
               "main": "Beckenham Junction",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "BOG",
               "main": "Bognor Regis",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "BTN",
               "main": "Brighton",
               "additional": null
             },
             {
-              "code": "g",
+              "code": "CAT",
               "main": "Caterham",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "CCH",
               "main": "Chichester",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "CLJ",
               "main": "Clapham Junction",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "CDN",
               "main": "Coulsdon Town",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "CYP",
               "main": "Crystal Palace",
               "additional": null
             },
             {
-              "code": "l",
+              "code": "DKG",
               "main": "Dorking",
               "additional": null
             },
             {
-              "code": "m",
-              "main": "Eastbourne",
-              "additional": null
-            },
-            {
-              "code": "n",
+              "code": "ECR",
               "main": "East Croydon",
               "additional": null
             },
             {
-              "code": "o",
+              "code": "EGR",
               "main": "East Grinstead",
               "additional": null
             },
             {
-              "code": "p",
+              "code": "EBN",
+              "main": "Eastbourne",
+              "additional": null
+            },
+            {
+              "code": "EPS",
               "main": "Epsom",
               "additional": null
             },
             {
-              "code": "q",
+              "code": "EPD",
               "main": "Epsom Downs",
               "additional": null
             },
             {
-              "code": "r",
+              "code": "GTW",
               "main": "Gatwick Airport",
               "additional": null
             },
             {
-              "code": "s",
+              "code": "GLD",
               "main": "Guildford",
               "additional": null
             },
             {
-              "code": "t",
+              "code": "HGS",
               "main": "Hastings",
               "additional": null
             },
             {
-              "code": "u",
+              "code": "HHE",
               "main": "Haywards Heath",
               "additional": null
             },
             {
-              "code": "v",
+              "code": "HRH",
               "main": "Horsham",
               "additional": null
             },
             {
-              "code": "w",
+              "code": "HOV",
               "main": "Hove",
               "additional": null
             },
             {
-              "code": "x",
+              "code": "KPA",
               "main": "Kensington Olympia",
               "additional": null
             },
             {
-              "code": "y",
+              "code": "LIT",
               "main": "Littlehampton",
               "additional": null
             },
             {
-              "code": "z",
+              "code": "LBG",
               "main": "London Bridge",
               "additional": null
             },
             {
-              "code": "A",
+              "code": "VIC",
               "main": "London Victoria",
               "additional": null
             },
             {
-              "code": "B",
+              "code": "MKC",
               "main": "Milton Keynes Central",
               "additional": null
             },
             {
-              "code": "C",
+              "code": "NWD",
               "main": "Norwood Junction",
               "additional": null
             },
             {
-              "code": "D",
+              "code": "ORE",
               "main": "Ore",
               "additional": null
             },
             {
-              "code": "E",
-              "main": "Portsmouth Harbour",
-              "additional": null
-            },
-            {
-              "code": "F",
+              "code": "PMS",
               "main": "Portsmouth & Southsea",
               "additional": null
             },
             {
-              "code": "G",
+              "code": "PMH",
+              "main": "Portsmouth Harbour",
+              "additional": null
+            },
+            {
+              "code": "PUR",
               "main": "Purley",
               "additional": null
             },
             {
-              "code": "H",
+              "code": "RDH",
               "main": "Redhill",
               "additional": null
             },
             {
-              "code": "I",
+              "code": "REI",
               "main": "Reigate",
               "additional": null
             },
             {
-              "code": "J",
+              "code": "SEF",
               "main": "Seaford",
               "additional": null
             },
             {
-              "code": "K",
+              "code": "SRS",
               "main": "Selhurst",
               "additional": null
             },
             {
-              "code": "L",
+              "code": "SPB",
               "main": "Shepherds Bush",
               "additional": null
             },
             {
-              "code": "M",
+              "code": "SMI",
               "main": "Smitham",
               "additional": null
             },
             {
-              "code": "N",
-              "main": "Southampton Central",
-              "additional": null
-            },
-            {
-              "code": "O",
+              "code": "SCY",
               "main": "South Croydon",
               "additional": null
             },
             {
-              "code": "P",
+              "code": "SOU",
+              "main": "Southampton Central",
+              "additional": null
+            },
+            {
+              "code": "SRH",
               "main": "Streatham Hill",
               "additional": null
             },
             {
-              "code": "Q",
+              "code": "SUO",
               "main": "Sutton",
               "additional": null
             },
             {
-              "code": "R",
+              "code": "TAT",
               "main": "Tattenham Corner",
               "additional": null
             },
             {
-              "code": "S",
+              "code": "TBD",
               "main": "Three Bridges",
               "additional": null
             },
             {
-              "code": "T",
+              "code": "TON",
               "main": "Tonbridge",
               "additional": null
             },
             {
-              "code": "U",
+              "code": "WFJ",
               "main": "Watford Junction",
               "additional": null
             },
             {
-              "code": "V",
+              "code": "WCY",
               "main": "West Croydon",
               "additional": null
             },
             {
-              "code": "W",
+              "code": "WWO",
               "main": "West Worthing",
               "additional": null
             },
             {
-              "code": "X",
+              "code": "WRH",
               "main": "Worthing",
               "additional": null
             },
             {
-              "code": "Y",
+              "code": "WEB",
               "main": "www.southernrailway.com",
               "additional": null
             },
             {
-              "code": "Z",
+              "code": "SPE",
               "main": "Special",
               "additional": null
             }
@@ -8962,168 +9097,188 @@
           "operatorKey": "thameslink",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "AFK",
               "main": "Ashford International",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BKJ",
               "main": "Beckenham Junction",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "BDM",
               "main": "Bedford",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "BFR",
               "main": "Blackfriars",
               "additional": null
             },
             {
-              "code": "g",
+              "code": "BTN",
               "main": "Brighton",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "BMS",
               "main": "Bromley South",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "CTK",
               "main": "City Thameslink",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "CRI",
               "main": "Cricklewood",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "ECR",
               "main": "East Croydon",
               "additional": null
             },
             {
-              "code": "l",
+              "code": "EPH",
               "main": "Elephant & Castle",
               "additional": null
             },
             {
-              "code": "m",
+              "code": "ZFD",
               "main": "Farringdon",
               "additional": null
             },
             {
-              "code": "n",
+              "code": "FLT",
               "main": "Flitwick",
               "additional": null
             },
             {
-              "code": "o",
+              "code": "GTW",
               "main": "Gatwick Airport",
               "additional": null
             },
             {
-              "code": "p",
+              "code": "HPD",
               "main": "Harpenden",
               "additional": null
             },
             {
-              "code": "q",
+              "code": "HHE",
               "main": "Haywards Heath",
               "additional": null
             },
             {
-              "code": "r",
+              "code": "KTH",
               "main": "Kent House",
               "additional": null
             },
             {
-              "code": "s",
+              "code": "KTN",
               "main": "Kentish Town",
               "additional": null
             },
             {
-              "code": "t",
+              "code": "LEA",
               "main": "Leagrave",
               "additional": null
             },
             {
-              "code": "u",
+              "code": "LBG",
               "main": "London Bridge",
               "additional": null
             },
             {
-              "code": "v",
+              "code": "VIC",
               "main": "London Victoria",
               "additional": null
             },
             {
-              "code": "w",
+              "code": "LUT",
               "main": "Luton",
               "additional": null
             },
             {
-              "code": "x",
+              "code": "ORP",
               "main": "Orpington",
               "additional": null
             },
             {
-              "code": "y",
-              "main": "Peckham Rye",
+              "code": "PRP",
+              "main": "Preston Park",
               "additional": null
             },
             {
-              "code": "z",
-              "main": "Peterborough",
+              "code": "RDT",
+              "main": "Radlett",
               "additional": null
             },
             {
-              "code": "A",
+              "code": "RDH",
+              "main": "Redhill",
+              "additional": null
+            },
+            {
+              "code": "RTR",
+              "main": "Rochester",
+              "additional": null
+            },
+            {
+              "code": "SEV",
+              "main": "Sevenoaks",
+              "additional": null
+            },
+            {
+              "code": "SAC",
+              "main": "St Albans City",
+              "additional": null
+            },
+            {
+              "code": "STP",
+              "main": "St Pancras",
+              "additional": null
+            },
+            {
+              "code": "SUO",
               "main": "Sutton",
               "additional": null
             },
             {
-              "code": "B",
-              "main": "Thameslink",
+              "code": "TBD",
+              "main": "Three Bridges",
               "additional": null
             },
             {
-              "code": "C",
-              "main": "Tonbridge",
-              "additional": null
-            },
-            {
-              "code": "D",
+              "code": "WHP",
               "main": "West Hampstead",
               "additional": null
             },
             {
-              "code": "E",
+              "code": "WIM",
               "main": "Wimbledon",
               "additional": null
             },
             {
-              "code": "F",
-              "main": "Woking",
+              "code": "OOS",
+              "main": "Out of Service",
               "additional": null
             },
             {
-              "code": "G",
-              "main": "Woolwich Arsenal",
+              "code": "SPE",
+              "main": "Special",
               "additional": null
             }
           ],
@@ -9134,122 +9289,122 @@
           "operatorKey": "gn",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "BDK",
               "main": "Baldock",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BIW",
               "main": "Biggleswade",
               "additional": null
             },
             {
-              "code": "e",
-              "main": "Cambridge",
-              "additional": null
-            },
-            {
-              "code": "f",
-              "main": "Cambridge North",
-              "additional": null
-            },
-            {
-              "code": "g",
-              "main": "Ely",
-              "additional": null
-            },
-            {
-              "code": "h",
-              "main": "Finsbury Park",
-              "additional": null
-            },
-            {
-              "code": "i",
-              "main": "Hertford North",
-              "additional": null
-            },
-            {
-              "code": "j",
-              "main": "Hitchin",
-              "additional": null
-            },
-            {
-              "code": "k",
-              "main": "Huntingdon",
-              "additional": null
-            },
-            {
-              "code": "l",
-              "main": "London King's Cross",
-              "additional": null
-            },
-            {
-              "code": "m",
-              "main": "Kings Lynn",
-              "additional": null
-            },
-            {
-              "code": "n",
-              "main": "Letchworth Garden City",
-              "additional": null
-            },
-            {
-              "code": "o",
-              "main": "Peterborough",
-              "additional": null
-            },
-            {
-              "code": "p",
-              "main": "Potters Bar",
-              "additional": null
-            },
-            {
-              "code": "q",
-              "main": "Royston",
-              "additional": null
-            },
-            {
-              "code": "r",
-              "main": "Stevenage",
-              "additional": null
-            },
-            {
-              "code": "s",
-              "main": "St Neots",
-              "additional": null
-            },
-            {
-              "code": "t",
-              "main": "Welwyn Garden City",
-              "additional": null
-            },
-            {
-              "code": "u",
+              "code": "BTN",
               "main": "Brighton",
               "additional": null
             },
             {
-              "code": "v",
+              "code": "CBG",
+              "main": "Cambridge",
+              "additional": null
+            },
+            {
+              "code": "CMB",
+              "main": "Cambridge North",
+              "additional": null
+            },
+            {
+              "code": "ELY",
+              "main": "Ely",
+              "additional": null
+            },
+            {
+              "code": "FPK",
+              "main": "Finsbury Park",
+              "additional": null
+            },
+            {
+              "code": "GTW",
               "main": "Gatwick Airport",
               "additional": null
             },
             {
-              "code": "w",
+              "code": "HFN",
+              "main": "Hertford North",
+              "additional": null
+            },
+            {
+              "code": "HIT",
+              "main": "Hitchin",
+              "additional": null
+            },
+            {
+              "code": "HUN",
+              "main": "Huntingdon",
+              "additional": null
+            },
+            {
+              "code": "KLN",
+              "main": "Kings Lynn",
+              "additional": null
+            },
+            {
+              "code": "LET",
+              "main": "Letchworth Garden City",
+              "additional": null
+            },
+            {
+              "code": "KGX",
+              "main": "London King's Cross",
+              "additional": null
+            },
+            {
+              "code": "VIC",
               "main": "London Victoria",
               "additional": null
             },
             {
-              "code": "x",
+              "code": "PBO",
+              "main": "Peterborough",
+              "additional": null
+            },
+            {
+              "code": "PBR",
+              "main": "Potters Bar",
+              "additional": null
+            },
+            {
+              "code": "RYS",
+              "main": "Royston",
+              "additional": null
+            },
+            {
+              "code": "SNO",
+              "main": "St Neots",
+              "additional": null
+            },
+            {
+              "code": "SVG",
+              "main": "Stevenage",
+              "additional": null
+            },
+            {
+              "code": "WGC",
+              "main": "Welwyn Garden City",
+              "additional": null
+            },
+            {
+              "code": "SPE",
               "main": "Special",
               "additional": null
             }
@@ -9262,112 +9417,112 @@
           "livery": "Greater Anglia",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "AUD",
               "main": "Audley End",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BIS",
               "main": "Bishops Stortford",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "BXB",
               "main": "Broxbourne",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "CBG",
               "main": "Cambridge",
               "additional": null
             },
             {
-              "code": "g",
+              "code": "CMB",
               "main": "Cambridge North",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "CHN",
               "main": "Cheshunt",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "CHI",
               "main": "Chingford",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "ELY",
               "main": "Ely",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "ENF",
               "main": "Enfield Town",
               "additional": null
             },
             {
-              "code": "l",
+              "code": "HWM",
               "main": "Harlow Mill",
               "additional": null
             },
             {
-              "code": "m",
+              "code": "HWN",
               "main": "Harlow Town",
               "additional": null
             },
             {
-              "code": "n",
+              "code": "HFE",
               "main": "Hertford East",
               "additional": null
             },
             {
-              "code": "o",
+              "code": "KLN",
               "main": "Kings Lynn",
               "additional": null
             },
             {
-              "code": "p",
+              "code": "LST",
               "main": "London Liverpool Street",
               "additional": null
             },
             {
-              "code": "q",
+              "code": "SVS",
               "main": "Seven Sisters",
               "additional": null
             },
             {
-              "code": "r",
+              "code": "SSD",
               "main": "Stansted Airport",
               "additional": null
             },
             {
-              "code": "s",
+              "code": "SRA",
               "main": "Stratford",
               "additional": null
             },
             {
-              "code": "t",
+              "code": "TOM",
               "main": "Tottenham Hale",
               "additional": null
             },
             {
-              "code": "u",
+              "code": "WAR",
               "main": "Ware",
               "additional": null
             },
             {
-              "code": "v",
+              "code": "SPE",
               "main": "Special",
               "additional": null
             }
@@ -9378,102 +9533,102 @@
           "operatorKey": "gwr",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "AML",
               "main": "Acton Main Line",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "BPW",
               "main": "Bristol Parkway",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "CDF",
               "main": "Cardiff Central",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "DID",
               "main": "Didcot Parkway",
               "additional": null
             },
             {
-              "code": "g",
+              "code": "EAL",
               "main": "Ealing Broadway",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "HAY",
               "main": "Hayes & Harlington",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "HWV",
               "main": "Heathrow Terminal 5",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "PAD",
               "main": "London Paddington",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "MAI",
               "main": "Maidenhead",
               "additional": null
             },
             {
-              "code": "l",
+              "code": "NBY",
               "main": "Newbury",
               "additional": null
             },
             {
-              "code": "m",
+              "code": "NRC",
               "main": "Newbury Racecourse",
               "additional": null
             },
             {
-              "code": "n",
+              "code": "NWP",
               "main": "Newport",
               "additional": null
             },
             {
-              "code": "o",
+              "code": "RDG",
               "main": "Reading",
               "additional": null
             },
             {
-              "code": "p",
+              "code": "SLO",
               "main": "Slough",
               "additional": null
             },
             {
-              "code": "q",
+              "code": "SWI",
               "main": "Swindon",
               "additional": null
             },
             {
-              "code": "r",
+              "code": "TWY",
               "main": "Twyford",
               "additional": null
             },
             {
-              "code": "s",
+              "code": "WDT",
               "main": "West Drayton",
               "additional": null
             },
             {
-              "code": "t",
+              "code": "SPE",
               "main": "Special",
               "additional": null
             }
@@ -9485,57 +9640,57 @@
           "operatorKey": "c2c",
           "displays": [
             {
-              "code": "a",
+              "code": "0",
               "main": "Blank",
               "additional": null
             },
             {
-              "code": "b",
+              "code": "ESR",
               "main": "Electrostar",
               "additional": null
             },
             {
-              "code": "c",
+              "code": "BKG",
               "main": "Barking",
               "additional": null
             },
             {
-              "code": "d",
+              "code": "GRY",
               "main": "Grays",
               "additional": null
             },
             {
-              "code": "e",
+              "code": "FST",
               "main": "London Fenchurch Street",
               "additional": null
             },
             {
-              "code": "f",
+              "code": "LST",
               "main": "London Liverpool Street",
               "additional": null
             },
             {
-              "code": "g",
+              "code": "PSE",
               "main": "Pitsea",
               "additional": null
             },
             {
-              "code": "h",
+              "code": "SRY",
               "main": "Shoeburyness",
               "additional": null
             },
             {
-              "code": "i",
+              "code": "SOC",
               "main": "Southend Central",
               "additional": null
             },
             {
-              "code": "j",
+              "code": "UPM",
               "main": "Upminster",
               "additional": null
             },
             {
-              "code": "k",
+              "code": "SPE",
               "main": "Special",
               "additional": null
             }
